@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявка № 853933 — кабинет покупателя</title>
+  <meta name="description" content="Прототип кабинета покупателя: статус заявки, подобранные товары, итог и счёт.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <div class="brand"><span class="brand__mark" aria-hidden="true">◆</span> Кабинет покупателя</div>
+      <div class="topbar__user" id="payer-short"></div>
+    </div>
+  </header>
+
+  <div class="demo" role="region" aria-label="Демонстрация состояний">
+    <div class="wrap demo__inner">
+      <span class="demo__label">Демо: состояние заявки</span>
+      <div class="demo__buttons" id="demo-buttons"></div>
+    </div>
+  </div>
+
+  <main class="wrap" id="app" aria-live="polite">
+    <p class="loading">Загружаем заявку…</p>
+  </main>
+
+  <footer class="wrap footer">
+    Прототип. Все реквизиты и документы учебные, счёт не предназначен для оплаты.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
